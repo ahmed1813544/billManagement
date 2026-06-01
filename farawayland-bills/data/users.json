@@ -1,0 +1,98 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "username": "admin",
+            "password": "$2y$10$Awxxvrna9O9B5Rfg.MBdf.EIahzOAxAXywHgevcWXm3EYVnHJ.Fpq",
+            "waterMeterId": "AD000000",
+            "street": "Admin Street",
+            "houseNumber": 1,
+            "floor": null,
+            "door": null,
+            "isAdmin": true,
+            "readings": [],
+            "bills": []
+        },
+        {
+            "id": 2,
+            "username": "riverdale_joe",
+            "password": "$2y$10$0UilbkkKGiieZf08uIlpAumXFFllmhdUzCduR05YYR0QjQRphRIyy",
+            "waterMeterId": "WM123455",
+            "street": "Crystal River Lane",
+            "houseNumber": 42,
+            "floor": 2,
+            "door": "A",
+            "isAdmin": false,
+            "readings": [
+                {
+                    "id": 1,
+                    "value": 150,
+                    "datetime": "2026-01-15 10:30:00"
+                },
+                {
+                    "id": 2,
+                    "value": 178,
+                    "datetime": "2026-02-14 09:15:00"
+                },
+                {
+                    "id": 3,
+                    "value": 205,
+                    "datetime": "2026-03-12 14:45:00"
+                },
+                {
+                    "id": 4,
+                    "value": 238,
+                    "datetime": "2026-04-10 11:20:00"
+                }
+            ],
+            "bills": []
+        },
+        {
+            "id": 3,
+            "username": "meadow_mary",
+            "password": "$2y$10$0UilbkkKGiieZf08uIlpAumXFFllmhdUzCduR05YYR0QjQRphRIyy",
+            "waterMeterId": "AB789012",
+            "street": "Emerald Meadow Road",
+            "houseNumber": 15,
+            "floor": null,
+            "door": null,
+            "isAdmin": false,
+            "readings": [
+                {
+                    "id": 1,
+                    "value": 90,
+                    "datetime": "2026-01-10 08:00:00"
+                },
+                {
+                    "id": 2,
+                    "value": 130,
+                    "datetime": "2026-02-10 08:00:00"
+                },
+                {
+                    "id": 3,
+                    "value": 175,
+                    "datetime": "2026-03-10 08:00:00"
+                },
+                {
+                    "id": 4,
+                    "value": 230,
+                    "datetime": "2026-04-10 08:00:00"
+                }
+            ],
+            "bills": []
+        },
+        {
+            "username": "ahmed",
+            "password": "$2y$10$pqIY1D3uc40TzEGKOMrJneD9xEsiTb2VFM4RMhaYWBFEOuxHonfkG",
+            "waterMeterId": "WM123456",
+            "street": "street 2",
+            "houseNumber": 12,
+            "floor": null,
+            "door": null,
+            "id": 4,
+            "isAdmin": false,
+            "readings": [],
+            "bills": []
+        }
+    ]
+}
